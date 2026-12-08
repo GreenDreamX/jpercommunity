@@ -1,12 +1,11 @@
-# ⛩️ JPER Community Platform Ekstrakurikuler Bahasa Jepang
+# JPER Community Platform
 
-[![Next.js 16](https://img.shields.io/badge/Next.js-16%20App%20Router-black?style=flat-square&logo=next.js)](https://nextjs.org/)
 [![Supabase](https://img.shields.io/badge/Database-Supabase%20PostgreSQL-emerald?style=flat-square&logo=supabase)](https://supabase.com/)
 [![Firebase Auth](https://img.shields.io/badge/Auth-Firebase%20Authentication-orange?style=flat-square&logo=firebase)](https://firebase.google.com/)
 [![Vercel Deployment](https://img.shields.io/badge/Hosting-Vercel-black?style=flat-square&logo=vercel)](https://vercel.com/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
 
-**JPER Community** adalah platform digital terpadu untuk manajemen kegiatan ekstrakurikuler, portal belajar (*LMS*), pusat formulir dinamis, generator shortlink resmi, serta panel admin pengurus (*Studio Management*) **Ekstrakurikuler Bahasa Jepang**.
+**JPER Community** adalah platform digital terpadu untuk manajemen kegiatan ekstrakurikuler, portal belajar (*LMS*), pusat formulir, generator shortlink resmi, serta panel admin pengurus (*Studio Management*) **Ekstrakurikuler Bahasa Jepang**.
 
 > **Domain Utama:** [`jper.my.id`](https://jper.my.id)
 
